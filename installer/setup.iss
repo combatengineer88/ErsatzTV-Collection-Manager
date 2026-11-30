@@ -1,7 +1,7 @@
 [Setup]
 AppId=ErsatzTVCollectionManager
 AppName=ErsatzTV Collection Manager
-AppVersion=1.0.0
+AppVersion=1.1.0
 DefaultDirName={localappdata}\Programs\ErsatzTV Collection Manager
 PrivilegesRequired=lowest
 OutputDir=..\dist

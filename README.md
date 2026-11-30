@@ -1,9 +1,4 @@
-# ErsatzTV Collection Manager
-Windows WPF companion for ErsatzTV Legacy. Version 1.0.0.
-
-Connect, enter exact library names, select libraries, generate genre/decade or metadata proposals, review queries and create selected native Smart Collections. Existing names are skipped; no database access or deletions. Before creating, existing collection definitions are exported to LocalAppData as a JSON backup.
-
-API key is optional and never persisted. HTTPS required for non-loopback servers. Library discovery, title previews, channels, schedules and automatic updates are not implemented yet. Verify actual search results in ErsatzTV before scheduling, especially library filters on older search indexes.
-
+# ErsatzTV Collection Manager v1.1.0
+Windows WPF companion for ErsatzTV Legacy API 3.
+Connect, discover local libraries from SQLite in read-only mode, select libraries (unchecked by default), suggest categories from indexed metadata, preview estimated matching movies/shows, create native Smart Collections through API, edit/delete selected existing collections with confirmation and JSON definition backup. Manual library entry remains available. Local estimates are not exact search results; verify in ErsatzTV before scheduling. Franchise suggestions are not inferred. Settings optionally encrypted with Windows DPAPI. Update Center downloads the latest GitHub release installer, verifies published SHA256 and opens the installer; application closes. Installer is interactive, not unattended. Channel creation remains future work.
 Build: dotnet publish src/Manager.csproj -c Release -r win-x64 --self-contained true
-GitHub Actions produces installer and portable ZIP. Version tags publish release assets.
